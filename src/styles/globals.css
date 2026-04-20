@@ -1,0 +1,298 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@1,400;1,500;1,600;1,700&display=swap');
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  
+  /* Entre Mares Color Palette */
+  --ocean-deep: #0A1C26;
+  --ocean-dark: #071317;
+  --warm-white: #F4F2EE;
+  --pearl-blue: #3A5C73;
+  --amber-accent: #C5A46D;
+  
+  --background: #0A1C26;
+  --foreground: #F4F2EE;
+  --card: #071317;
+  --card-foreground: #F4F2EE;
+  --popover: #071317;
+  --popover-foreground: #F4F2EE;
+  --primary: #C5A46D;
+  --primary-foreground: #071317;
+  --secondary: #3A5C73;
+  --secondary-foreground: #F4F2EE;
+  --muted: #3A5C73;
+  --muted-foreground: #F4F2EE;
+  --accent: #C5A46D;
+  --accent-foreground: #071317;
+  --destructive: #d4183d;
+  --destructive-foreground: #ffffff;
+  --border: rgba(58, 92, 115, 0.3);
+  --input: transparent;
+  --input-background: rgba(58, 92, 115, 0.2);
+  --switch-background: #3A5C73;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: #C5A46D;
+  --chart-1: #C5A46D;
+  --chart-2: #3A5C73;
+  --chart-3: #0A1C26;
+  --chart-4: #071317;
+  --chart-5: #F4F2EE;
+  --radius: 0.625rem;
+  --sidebar: #071317;
+  --sidebar-foreground: #F4F2EE;
+  --sidebar-primary: #C5A46D;
+  --sidebar-primary-foreground: #071317;
+  --sidebar-accent: #3A5C73;
+  --sidebar-accent-foreground: #F4F2EE;
+  --sidebar-border: rgba(58, 92, 115, 0.3);
+  --sidebar-ring: #C5A46D;
+}
+
+.dark {
+  --background: #0A1C26;
+  --foreground: #F4F2EE;
+  --card: #071317;
+  --card-foreground: #F4F2EE;
+  --popover: #071317;
+  --popover-foreground: #F4F2EE;
+  --primary: #C5A46D;
+  --primary-foreground: #071317;
+  --secondary: #3A5C73;
+  --secondary-foreground: #F4F2EE;
+  --muted: #3A5C73;
+  --muted-foreground: #F4F2EE;
+  --accent: #C5A46D;
+  --accent-foreground: #071317;
+  --destructive: #d4183d;
+  --destructive-foreground: #ffffff;
+  --border: rgba(58, 92, 115, 0.3);
+  --input: rgba(58, 92, 115, 0.2);
+  --ring: #C5A46D;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --chart-1: #C5A46D;
+  --chart-2: #3A5C73;
+  --chart-3: #0A1C26;
+  --chart-4: #071317;
+  --chart-5: #F4F2EE;
+  --sidebar: #071317;
+  --sidebar-foreground: #F4F2EE;
+  --sidebar-primary: #C5A46D;
+  --sidebar-primary-foreground: #071317;
+  --sidebar-accent: #3A5C73;
+  --sidebar-accent-foreground: #F4F2EE;
+  --sidebar-border: rgba(58, 92, 115, 0.3);
+  --sidebar-ring: #C5A46D;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  
+  --color-ocean-deep: var(--ocean-deep);
+  --color-ocean-dark: var(--ocean-dark);
+  --color-warm-white: var(--warm-white);
+  --color-pearl-blue: var(--pearl-blue);
+  --color-amber-accent: var(--amber-accent);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+/**
+ * Base typography. This is not applied to elements which have an ancestor with a Tailwind text class.
+ */
+@layer base {
+  :where(:not(:has([class*=' text-']), :not(:has([class^='text-'])))) {
+    h1 {
+      font-size: var(--text-2xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+      font-family: 'Cormorant Garamond', serif;
+    }
+
+    h2 {
+      font-size: var(--text-xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+      font-family: 'Cormorant Garamond', serif;
+    }
+
+    h3 {
+      font-size: var(--text-lg);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+      font-family: 'Cormorant Garamond', serif;
+    }
+
+    h4 {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+      font-family: 'Cormorant Garamond', serif;
+    }
+
+    p {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+      font-family: 'Inter', sans-serif;
+    }
+
+    label {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+      font-family: 'Inter', sans-serif;
+    }
+
+    button {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+      font-family: 'Inter', sans-serif;
+    }
+
+    input {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+      font-family: 'Inter', sans-serif;
+    }
+  }
+}
+
+html {
+  font-size: var(--font-size);
+}
+
+/* Custom utility classes for Entre Mares */
+@layer utilities {
+  .font-cormorant {
+    font-family: 'Cormorant Garamond', serif;
+  }
+  
+  .font-playfair {
+    font-family: 'Playfair Display', serif;
+  }
+  
+  .font-inter {
+    font-family: 'Inter', sans-serif;
+  }
+  
+  .tracking-slight {
+    letter-spacing: 0.02em;
+  }
+  
+  .bubbles {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+  }
+  
+  .bubble {
+    position: absolute;
+    background: radial-gradient(circle, rgba(197, 164, 109, 0.15) 0%, transparent 70%);
+    border-radius: 50%;
+    animation: float 15s infinite ease-in-out;
+  }
+  
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0) translateX(0);
+      opacity: 0;
+    }
+    10% {
+      opacity: 0.3;
+    }
+    50% {
+      transform: translateY(-100vh) translateX(20px);
+      opacity: 0.5;
+    }
+    90% {
+      opacity: 0.3;
+    }
+  }
+  
+  /* Smooth scroll */
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+  
+  /* Touch optimizations for mobile */
+  @media (hover: none) and (pointer: coarse) {
+    /* Remove custom cursor on touch devices */
+    * {
+      cursor: auto !important;
+    }
+    
+    /* Better tap targets */
+    button, a, input, select, textarea {
+      min-height: 44px;
+      min-width: 44px;
+    }
+  }
+  
+  /* Hide custom cursor on touch devices */
+  @media (hover: none) {
+    .fixed.pointer-events-none[style*="cursor"] {
+      display: none !important;
+    }
+  }
+}
